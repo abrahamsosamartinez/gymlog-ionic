@@ -1,0 +1,18 @@
+/* Tema de la app: colores personalizados de Ionic.
+   Cambiando estas variables se cambia el aspecto de TODOS los
+   componentes a la vez. Es la forma oficial de personalizar Ionic. */
+:root {
+  --ion-color-primary: #6c3ce9;
+  --ion-color-primary-rgb: 108, 60, 233;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #5f35cd;
+  --ion-color-primary-tint: #7b50eb;
+
+  --ion-color-secondary: #00b8a9;
+  --ion-color-secondary-rgb: 0, 184, 169;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade: #00a295;
+  --ion-color-secondary-tint: #1abfb2;
+}
