@@ -5,8 +5,7 @@ para registrar entrenamientos de gimnasio, consultar el historial,
 organizar las rutinas semanales y ver el progreso con un sistema de
 rangos por músculo (gamificación).
 
-Proyecto de la asignatura de Desarrollo de Interfaces / Programación
-Multimedia y Dispositivos Móviles — 2º DAM.
+Proyecto de la asignatura Optativa — 2º DAM.
 
 ## ¿Qué hace la aplicación?
 
@@ -133,4 +132,4 @@ npm run preview
 
 ## Repositorio
 
-Enlace a GitHub: _(pendiente de rellenar al subir el proyecto)_
+Enlace a GitHub: https://github.com/abrahamsosamartinez/gymlog-ionic
